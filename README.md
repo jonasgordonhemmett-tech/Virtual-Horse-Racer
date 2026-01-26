@@ -1,1 +1,4 @@
 Horse racing simulation game.
+
+# Virtual_Horse_Racer.py
+Main program, it lets you play races, view basic stats, and configure settings
